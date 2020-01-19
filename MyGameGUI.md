@@ -1,0 +1,1 @@
+This class is a GUI class which draws the game arena by stdDraw.<br />
