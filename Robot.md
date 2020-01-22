@@ -32,10 +32,10 @@ Each fruit has some features, such as: <br />
 ***Setter:***<br />
 **setSrc(key)-** Updates the node of the robot.<br />
 **setDest(key)-** Updates the destination of the robot.<br />
-**setPos(Point3D p)-**Updates the robot location.<br />
+**setPos(Point3D p)-** Updates the robot location.<br />
 
 ***toString():***<br />
 **toString()-**  returns a string represents a robot.<br />
 
 
-![](https://github.com/NoaAizer/OOP_Ex3-4/blob/master/data/robot.png)
+![example](https://github.com/NoaAizer/OOP_Ex3-4/blob/master/data/robot.png)
