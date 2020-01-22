@@ -22,11 +22,12 @@ We were asked to meet the goals shown in the table -<br />
 
 # How to play?<br />
 
+**Running the game through "Ex4_Client" class.**<br />
 * Enter your ID<br />
 ![An Example:](https://github.com/NoaAizer/OOP_Ex3-4/blob/master/data/enterID.png)<br />
 * Choose the stage you want to play (you can pick a level only if you passed all the previous levels): <br />
 ![An Example:](https://github.com/NoaAizer/OOP_Ex3-4/blob/master/data/pick%20a%20level.png)<br />
->You can pass a level only if you got the above the minimal score and below the maximal moves number<br />(According to the table above)<br />
+>You can pass a level only if you got the above the minimal score and below the maximal moves number (According to the table above)<br />
 * Choose playing mode: (Auto or Manual)<br />
 ![An Example:](https://github.com/NoaAizer/OOP_Ex3-4/blob/master/data/game%20mode.png)<br />
 * In manual game - click on the vertex to which the robot will go.<br />
