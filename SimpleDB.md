@@ -15,7 +15,7 @@ There are some features in that class represents data about a given user (by his
 •      **Highest Level-** The highest level he has reached. <br />
 •	**Highest Grades-** The highest grades he got in each level. <br />
 •	**Positions-** The positions in each on of the 11 levels. . <br />
-•	**Passed Levels-** A data structure that contains the minimum score and the maximum number of moves a user has to<br />                     make in order pass the levels. <br />
+•	**Passed Levels-** A data structure that contains the minimum score and the maximum number of moves a user has to make in order pass the levels. <br />
 
 ## The methods in the class:
 
