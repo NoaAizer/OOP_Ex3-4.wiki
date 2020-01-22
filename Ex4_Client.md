@@ -1,1 +1,2 @@
-Through the "Ex4_Client" class, run the game.<br />
+This class is the "main" method running the whole project.<br />
+In order to start playing the game you need to run this class.<br />
