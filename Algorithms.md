@@ -22,7 +22,7 @@ Explanation and details for graph_algo can be found in Assignment 2 - [Graphs](h
 **moveRobotsAuto()-** This is the main algorithms which move the robots automatically.
 Each robot goes to the closest fruit which unselected by another robot:
 * *If the robot is on a source node of an edge with fruits*- finds the adjacent edge with the highest fruit values and goes to his destination node, updates this edge to be selected and adds the destination node to the list of robot's destination nodes.
-* *Otherwise*, finds the closet fruit to the robot by using 'ShortestPathDist' algorithm (which use DFS algorithm)
+* *Otherwise*, finds the closet fruit to the robot by using 'ShortestPathDist' algorithm (which use Dijkstra algorithm)
 and check that there is no other robot goes to that fruit.Updates this edge to be selected and adds the destination node to the list of robot's destination nodes. - if there is a robot goes to that destination node, the robot goes to another neighbor node.
 > This algorithm is divided into several functions such as- bestAdj, closetFruit, resetEdgesTag, edgeOfFruit and nodesOfFruits.
 
