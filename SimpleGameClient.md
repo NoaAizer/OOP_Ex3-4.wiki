@@ -1,1 +1,0 @@
-Through the "SimpleGameClient" class, run the game.<br />
