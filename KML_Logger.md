@@ -15,4 +15,4 @@ Each KML_file has some features, such as: <br />
 **start()-** Starts write the KML file by stage number.<br />
 **addEdge(Point3D p1, Point3D p2)-** Adds the edges of the graph to the KML, (p1 is source node and p2 is destination node).<br />
 **addPlaceMark(String id, Point3D location)-** Adds an element to the KML, (id represents the type of the element and location of the element on the map). <br />
-**kmlEnd()-** Save KML to a file.<br /
+**kmlEnd()-** Save KML to a file.<br />
